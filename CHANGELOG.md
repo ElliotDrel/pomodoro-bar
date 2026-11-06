@@ -8,6 +8,8 @@ See [the request checklist](REQUEST-CHECKLIST.md) for the complete feature revie
 
 ## [Unreleased]
 
+- Standardize local and CI builds on stable .NET SDK 10.0.403 for consistent tooling and current security maintenance. Runtime compatibility repairs remain deferred to the next development session; app behavior and release version are unchanged.
+
 ## [1.3.0] - 2026-10-16
 
 Channel: Prod. [Release](https://github.com/ElliotDrel/pomodoro-bar/releases/tag/v1.3.0).

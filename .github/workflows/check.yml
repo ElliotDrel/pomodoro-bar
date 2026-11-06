@@ -22,6 +22,6 @@ jobs:
         run: ./tests/Changelog.Tests.ps1
       - uses: actions/setup-dotnet@v4
         with:
-          dotnet-version: '10.0.x'
+          dotnet-version: '10.0.403'
       - run: dotnet build src/PomodoroBar.csproj -c Dev
       - run: dotnet run --project tests/PomodoroBar.Tests.csproj -c Release
